@@ -1,7 +1,9 @@
+
+***
 ####Impediment Backlog (ScrumMaster)
 
 Hier werden Probleme und Hindernisse aufgelistet
 
-- Problem (Lösung) [x]
+- [x] Problem (Lösung)
 
--Ich muss dafür sorgen, dass jeder auf das *Repo* zugreifen kann (Anmeldung, Collaborator, testen) []
+- [ ] Ich muss dafür sorgen, dass jeder auf das *Repo* zugreifen kann (Anmeldung, Collaborator, testen)
