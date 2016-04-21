@@ -1,1 +1,1 @@
-Welcome to the Vyrus wiki!
+![Virus_Abbildung](https://upload.wikimedia.org/wikipedia/commons/e/eb/Emd-5577.jpg)
