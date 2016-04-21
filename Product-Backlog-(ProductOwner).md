@@ -1,6 +1,6 @@
 Hier werden die Anforderungen stehen (user stories)
 
-|Ich als [Funktion]|möchte [Ziel]|um/ damit [Nutzen]|K.-Pt.|
+|Ich als [Rolle]|möchte [Funktion/ Eigenschaft]|um/ damit [Nutzen]|K.-Pt.|
 |------------------|-------------|--------------|:----:|
 |**Minimal**|
 |Spieler|das Spiel per Mausklick pausieren, fortsetzen und neu starten können|komfortabler zu spielen|00|
