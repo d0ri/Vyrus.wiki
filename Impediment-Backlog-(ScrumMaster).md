@@ -1,6 +1,6 @@
 
 Hier werden Probleme und Hindernisse aufgelistet
 
-- [x] Problem (Lösung)
+~~Problem (Lösung)~~
 
-- [ ] Ich muss dafür sorgen, dass jeder auf das *Repo* zugreifen kann (Anmeldung, Collaborator, testen)
+Ich muss dafür sorgen, dass jeder auf das *Repo* zugreifen kann (Anmeldung, Collaborator, testen)
