@@ -1,6 +1,4 @@
-#VyrusWiki
-
-**Nützliche Links:** 
+####Nützliche Links: 
 
 [Trello Board](https://trello.com/b/ygfrreJa)
 
