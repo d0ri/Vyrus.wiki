@@ -2,6 +2,8 @@
 
 [Trello Board](https://trello.com/b/ygfrreJa)
 
+[Markdown Cheatsheet](http://assemble.io/docs/Cheatsheet-Markdown.html)
+
 [Unity](http://unity3d.com/get-unity)
 
 [Scrum auf Wikipedia](https://de.wikipedia.org/wiki/Scrum)
