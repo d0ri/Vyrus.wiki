@@ -1,4 +1,13 @@
-####Nützliche Links: 
+####Fortschritt:
+
+|Datum|K.-Pt.
+|:---|---
+|23.04.16|0/317
+||
+||
+||
+
+####Nützliche Links:
 
 [Trello Board](https://trello.com/b/ygfrreJa)
 
