@@ -1,3 +1,5 @@
+![Moodboard](https://github.com/d0ri/Vyrus/blob/1709be44db3466b1f7bb422b9a7f15836bb4bfef/Moodboard.jpg)
+
 Der Spieler ist ein [Virus](https://de.wikipedia.org/wiki/Viren), das frisch in einem Körper angekommen ist. Das Virus befindet sich in der Blutbahn (oder Körper allgemein?) des Menschen.
 Das Virus hat zu Beginn eine bestimmte Grundfarbe. Nun ist der Mensch aber schon gegen das Virus geimpft und somit hat er Antikörper im Blut, die den Virus auffressen wollen.
 Der Virus muss also schnellstmöglich mutieren, in dem er Zellen in einer anderen Farbe (z.B. grün) frisst.
