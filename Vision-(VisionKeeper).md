@@ -1,16 +1,16 @@
 ![Moodboard](https://github.com/d0ri/Vyrus/blob/1709be44db3466b1f7bb422b9a7f15836bb4bfef/Moodboard.jpg)
 
-Der Spieler ist ein [Virus](https://de.wikipedia.org/wiki/Viren), das frisch in einem Körper angekommen ist. Das Virus befindet sich in der Blutbahn (oder Körper allgemein?) des Menschen.
-Das Virus hat zu Beginn eine bestimmte Grundfarbe. Nun ist der Mensch aber schon gegen das Virus geimpft und somit hat er Antikörper im Blut, die den Virus auffressen wollen.
-Der Virus muss also schnellstmöglich mutieren, in dem er Zellen in einer anderen Farbe (z.B. grün) frisst.
-Wenn er genügend Zellen der Farbe grün gefressen hat(30? 50?), mutiert er und er wird selber grün. Also braucht der Mensch neue Antikörper. (Was passiert mit den alten???)
-Er bekommt eine neue Spritze und neue Antikörper gegen das neue Virus.
-Deshalb muss es wieder mutieren, also zum Beispiel rote Teilchen fressen und rot werden.
-
+Der Spieler ist ein [Virus](https://de.wikipedia.org/wiki/Viren), das frisch in einem menschlichen Körper angekommen ist. 
+Das Virus ist zu Beginn beispielsweise rot. Nun bekommt der Mensch aber eine Spritze mit roten Antiköpern im Blut, die den Virus bekämpfen wollen.
+Der Virus muss also schnellstmöglich mutieren, in dem er Zellen in einer anderen Farbe frisst. Dabei wird er immer „grüner“ und wächst. Da der Antikörper nur grün ist, erkennt er das Virus immer schlechter, je weniger grün er ist. Sobald der Virus von einem farblich passenden Antikörper berührt wird, schrumpft er etwas.
+Wenn er genügend Zellen der Farbe grün gefressen hat, mutiert er und er wird selber komplett grün. 
 Es gibt aber noch andere „Gegner“: Äpfel, kleine Desinfektionsmittelfläschchen und Vitamin C Tabletten. 
-Sobald der Virus einen Gegner oder einen Antikörper berührt, wird im in der benötigten Zahl zum Mutieren eins abgezogen (oder zwei? Oder bei Antikörpern zwei und bei den anderen Gegnern eins?)
+Sobald der Virus einen Gegner berührt, bleibt er für zwei Sekunden auf der Stelle stehen.
 
-Ziel des Spiels: Solange überleben wie möglich
-Pro Mutation wird dies natürlich schwieriger, mehr Gegner und weniger Fressbares.
+Er bekommt eine neue Spritze und neue Antikörper gegen das neue Virus. Dabei gibt es sechs Farben, also Levels.
+Es gibt eine Anzeige für die Forschung, sobald dieser voll ist, kommt die nächste Spritze mit Antikörpern.
+Und dazu eine Zeitanzeige.
 
-Dazu gibt es dann noch ein Textfeld (warum nochmal eigentlich ;)
+Ziel des Spiels: Solange überleben wie möglich. Die Zeit ist dabei der Highscore. 
+Pro Mutation wird dies natürlich schwieriger (???)
+Wenn der Virus eine bestimmte kleine Größe erreicht hat, hat der Mensch den Virus besiegt und das Spiel ist verloren.
