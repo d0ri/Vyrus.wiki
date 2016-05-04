@@ -1,11 +1,18 @@
 ####Fortschritt:
 
 |Datum|K.-Pt.
-|:---|---
+|:---|---:
 |23.04.16|0/317
+|05.05.16|63/317
 ||
 ||
-||
+_nicht bewertete User Stories nicht berücksichtigt_
+
+_teilweise erledigte User Stories anteilig berücksichtigt_
+
+
+***
+
 
 ####Nützliche Links:
 
