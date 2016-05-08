@@ -4,7 +4,7 @@
 |:---|---:
 |23.04.16|0/317
 |05.05.16|63/317
-||
+|09.05|125/317
 ||
 _nicht bewertete User Stories nicht berücksichtigt_
 
