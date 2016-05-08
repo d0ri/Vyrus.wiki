@@ -15,6 +15,7 @@ _teilweise erledigte User Stories anteilig berücksichtigt_
 
 
 ####Nützliche Links:
+[NormalMap-Online](http://cpetry.github.io/NormalMap-Online/)
 
 [Trello Board](https://trello.com/b/ygfrreJa)
 
