@@ -5,8 +5,9 @@
 |23.04.16|0/317
 |05.05.16|63/317
 |09.05|125/317
-|07.06|288+x/317(?)
-_nicht bewertete User Stories nicht berücksichtigt_
+|07.06|313/440+x
+
+_x = nicht bewertete Stories_
 
 _teilweise erledigte User Stories anteilig berücksichtigt_
 
