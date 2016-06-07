@@ -5,9 +5,9 @@
 |23.04|0/317
 |05.05|63/317
 |09.05|125/317
-|07.06|313/440+x
+|07.06|313/590
 
-_x = nicht bewertete Stories_
+_590 = 440 + 150(Schätzung für nicht bewertete User Stories)_
 
 _teilweise erledigte User Stories anteilig berücksichtigt_
 
