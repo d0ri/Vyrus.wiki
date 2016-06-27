@@ -12,3 +12,4 @@ _Hier werden Probleme und Hindernisse aufgelistet_
 - [x] ~~**Ich muss dafür sorgen, dass jeder über den aktuellen Stand informiert ist** (Scrumboard und Trello aktuell halten)~~
 - [x] ~~**Wir müssen Verpixelung verhindern** (Texturen sollten quadratisch und seamless (nahtlos) sein und einer Zweierpotenz entsprechen: 2^8=256, 2^9=512, 2^10=1024, 2^11=2048 -> Für Texturen reichen normalerweise 1024px*1024px, bei größeren Objekten sollten es 2048px*2048px sein. Gegebenenfalls UV-Maps in Maya anpassen);~~
 - [x] ~~**Wir müssen pünktlich zu den Terminen ersscheinen**~~
+- [x] ~~**Ich muss die Möglichkeiten des Leveldesigns dokumentieren (Leveldesign-Guide)**~~
